@@ -1,13 +1,13 @@
 {
-    "version": "3.5.2",
+    "version": "3.5.1",
     "description": "No!! MeiryoUI is Windows system font setting tool on Windows 8.1/10/11.",
-    "homepage": "https://www.tatsu-syo.info/MySoft/WinCust/index.html",
+    "homepage": "https://tatsu-syo.github.io/nomeiryoui/",
     "license": {
         "identifier": "MIT",
         "url": "https://github.com/Tatsu-syo/noMeiryoUI/blob/HEAD/LICENSE"
     },
-    "url": "https://github.com/Tatsu-syo/noMeiryoUI/releases/download/TAG-3.5.2/noMeiryoUI3.5.2.zip",
-    "hash": "16b8a2d39e28af5cc8eb6db4bea091e9e259cb6c19c3662afb5717dfcda03dea",
+    "url": "https://github.com/Tatsu-syo/noMeiryoUI/releases/download/TAG-3.5.1/noMeiryoUI3.5.1.zip",
+    "hash": "f96c2803a499c4e3b20e10bd423aa765d081b557536a5b6f3a7ba2aa9be93cf2",
     "pre_install": [
         "if (-not (Test-Path -Path \"$persist_dir\\noMeiryoUI.ini\" -PathType Leaf)) {",
         "    New-Item -Path \"$dir\\noMeiryoUI.ini\" -ItemType File -Force | Out-Null",
@@ -22,10 +22,11 @@
     ],
     "persist": "noMeiryoUI.ini",
     "checkver": {
-        "github": "https://api.github.com/repos/Tatsu-syo/noMeiryoUI/releases/latest",
-        "regex": "^(?i)TAG-([\\d.]+)$"
+        "github": "https://api.github.com/repos/Tatsu-syo/noMeiryoUI/releases",
+        "jsonpath": "$[?(@.prerelease == false)].assets[?(@.name =~ /^noMeiryoUI(?![^\"]+setup)/i)].browser_download_url",
+        "regex": "(?i)download/(?<tag>TAG-([\\d.]+))/(?<name>[^\"]+)"
     },
     "autoupdate": {
-        "url": "https://github.com/Tatsu-syo/noMeiryoUI/releases/download/TAG-$version/noMeiryoUI$version.zip"
+        "url": "https://github.com/Tatsu-syo/noMeiryoUI/releases/download/$matchTag/$matchName"
     }
 }

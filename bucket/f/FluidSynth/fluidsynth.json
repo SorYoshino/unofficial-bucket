@@ -21,7 +21,7 @@
     "env_add_path": "bin",
     "checkver": {
         "github": "https://api.github.com/repos/FluidSynth/fluidsynth/releases",
-        "jsonpath": "$[?(@.prerelease == false)].assets[?(@.name =~ /win(?!.+glib).+\\.zip$/i)].browser_download_url",
+        "jsonpath": "$[?(@.prerelease == false)].assets[?(@.name =~ /win(?![^\"]+glib)[^\"]+\\.zip$/i)].browser_download_url",
         "regex": "(?i)download/(?<tag>v?([\\d.]+))/(?<prefix>[^\"]+)-x(?:64|86)(?<suffix>-[^\"]+)?\\.zip"
     },
     "autoupdate": {
