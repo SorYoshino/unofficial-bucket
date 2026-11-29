@@ -1,9 +1,9 @@
 {
     "version": "3.0.0",
-    "description": "A cloud-based music player built on NetEase Player, offering a refined and elegant user interface.",
-    "homepage": "https://music.qier222.com",
+    "description": "A cross-platform desktop music player for local files, media servers, and plugins, with no built-in online music services.",
+    "homepage": "https://yesplaymusic.0xtangerine.com/en/",
     "license": {
-        "identifier": "MIT",
+        "identifier": "GPL-3.0-only",
         "url": "https://github.com/qier222/YesPlayMusic/blob/HEAD/LICENSE"
     },
     "suggest": {
@@ -11,16 +11,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/qier222/YesPlayMusic/releases/download/v3.0.0/YesPlayMusic-3.0.0-windows-x64-setup.exe",
-            "hash": "3c4bdca0983b4e723fb29f41fdc555597da0182ede8d9a6c2ab0eb88cf94ea08"
+            "url": "https://github.com/qier222/YesPlayMusic/releases/download/v3.0.0/YesPlayMusic-3.0.0-windows-x64-portable.zip",
+            "hash": "1eb5890f34c2b9287d05a6695dac332beda9b56b78c6573d22e0fbdfd3279bd5"
         }
-    },
-    "installer": {
-        "script": [
-            "Expand-7zipArchive -Path \"$dir\\$fname\" -DestinationPath \"$dir\\tmp\" -ExtractDir '$PLUGINSDIR' -Removal",
-            "Get-ChildItem -Path \"$dir\\tmp\" -Filter '*.7z' -File | Expand-7zipArchive -DestinationPath $dir -Removal",
-            "Remove-Item -Path \"$dir\\tmp\" -Recurse -Force -ErrorAction SilentlyContinue"
-        ]
     },
     "shortcuts": [
         [
@@ -30,18 +23,14 @@
     ],
     "checkver": {
         "github": "https://api.github.com/repos/qier222/YesPlayMusic/releases/latest",
-        "jsonpath": "$.assets[?(@.name =~ /Setup.+exe$/i)].browser_download_url",
-        "regex": "download/v([\\d.-]+)/(?<name>[^\"]+)"
+        "jsonpath": "$.assets[?(@.name =~ /windows(?![^\"]+setup)/i)].browser_download_url",
+        "regex": "download/(?<tag>[^/]+)/(?<name>YesPlayMusic-([\\d.]+)-windows[^\"]+)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/qier222/YesPlayMusic/releases/download/v$version/$matchName"
+                "url": "https://github.com/qier222/YesPlayMusic/releases/download/$matchTag/$matchName"
             }
-        },
-        "hash": {
-            "url": "$baseurl/latest.yml",
-            "regex": "(?s)$basename.+?$base64"
         }
     }
 }
