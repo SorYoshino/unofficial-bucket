@@ -1,5 +1,5 @@
 {
-    "version": "1.0.62",
+    "version": "1.0.63",
     "description": "A voice, video, and text communication platform for ARM64.",
     "homepage": "https://discord.com",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://stable.dl2.discordapp.net/distro/app/stable/win/arm64/1.0.62/DiscordSetup.exe#/Discord-1.0.62-aarch64-Setup.exe",
-            "hash": "9d17c54435fb6cecb9071c753fae22ef782bbaf3de19e7c65b727a87ab7bcacc"
+            "url": "https://stable.dl2.discordapp.net/distro/app/stable/win/arm64/1.0.63/DiscordSetup.exe#/Discord-1.0.63-aarch64-Setup.exe",
+            "hash": "246e459c4c44730f5bda8245b665919f3a41d7dbed050dfd6248aa2e9c48b801"
         }
     },
     "installer": {
