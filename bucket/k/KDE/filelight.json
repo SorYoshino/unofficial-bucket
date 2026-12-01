@@ -1,12 +1,12 @@
 {
-    "version": "26.12-2288",
+    "version": "26.12-2295",
     "description": "An application that visualizes disk usage with an intuitive concentric ring layout, making it easy to identify and free up space.",
     "homepage": "https://apps.kde.org/filelight/",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/utilities/filelight/release-26.12/windows/filelight-release_26.12-2288-windows-cl-msvc2022-x86_64.7z",
-            "hash": "cf5e1becac57728217693ea6a42d18922639ecb0f66449d285e89160f93d0c7f"
+            "url": "https://cdn.kde.org/ci-builds/utilities/filelight/release-26.12/windows/filelight-release_26.12-2295-windows-cl-msvc2022-x86_64.7z",
+            "hash": "60c353ceb8153c8b78e0aed59bc8e1c9ae0af448199791cb7a68076bbd623165"
         }
     },
     "bin": "bin\\filelight.exe",
