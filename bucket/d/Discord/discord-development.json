@@ -1,5 +1,5 @@
 {
-    "version": "1.0.1040",
+    "version": "1.0.1041",
     "description": "A voice, video, and text communication platform, providing access to the most internal and unrefined builds for development and testing purposes.",
     "homepage": "https://discord.com",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1040/DiscordDevelopmentSetup.exe#/DiscordDevelopment-1.0.1040-x86_64-Setup.exe",
-            "hash": "813e4a06ad4b101253b32804edb9ea1cc77b47247a3992b1e2ec6172f7202b09"
+            "url": "https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1041/DiscordDevelopmentSetup.exe#/DiscordDevelopment-1.0.1041-x86_64-Setup.exe",
+            "hash": "c354389ecd6123d99380be5f71518cdf640430cb29fb4dd5341b06a8e4614a52"
         }
     },
     "installer": {
