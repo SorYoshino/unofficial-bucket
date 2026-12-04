@@ -1,5 +1,5 @@
 {
-    "version": "1.0.1235",
+    "version": "1.0.1236",
     "description": "A voice, video, and text communication platform, offering early access to the newest features via the Public Test Build (PTB) prior to their general release.",
     "homepage": "https://discord.com",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://ptb.dl2.discordapp.net/distro/app/ptb/win/x64/1.0.1235/DiscordPTBSetup.exe#/DiscordPTB-1.0.1235-x86_64-Setup.exe",
-            "hash": "967379025fe965cc0cc364a79cfedbf250daa5fc9f90388b37fb13313c42ca67"
+            "url": "https://ptb.dl2.discordapp.net/distro/app/ptb/win/x64/1.0.1236/DiscordPTBSetup.exe#/DiscordPTB-1.0.1236-x86_64-Setup.exe",
+            "hash": "45a10322c8dc8a63fa71d35efd8c9dc241e4bd54f3c81b8feb470ecefde0f9c7"
         }
     },
     "installer": {
