@@ -1,5 +1,5 @@
 {
-    "version": "1.0.710",
+    "version": "1.0.716",
     "description": "A voice, video, and text communication platform for ARM64, serving as the bleeding-edge testing environment for the latest features and architectural updates.",
     "homepage": "https://discord.com",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://canary.dl2.discordapp.net/distro/app/canary/win/arm64/1.0.710/DiscordCanarySetup.exe#/DiscordCanary-1.0.710-aarch64-Setup.exe",
-            "hash": "3fa19931da86781670ee9a873ec2c7bdb17eb1cbecb7e94c7075986387f6913e"
+            "url": "https://canary.dl2.discordapp.net/distro/app/canary/win/arm64/1.0.716/DiscordCanarySetup.exe#/DiscordCanary-1.0.716-aarch64-Setup.exe",
+            "hash": "156d19619c231f8272220bbe18e71e04ec82e8a2612e70548fa530ac77aa8fa8"
         }
     },
     "installer": {
