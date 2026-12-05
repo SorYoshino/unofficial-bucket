@@ -1,5 +1,5 @@
 {
-    "version": "1.0.1031",
+    "version": "1.0.1034",
     "description": "A voice, video, and text communication platform for ARM64, providing access to the most internal and unrefined builds for development and testing purposes.",
     "homepage": "https://discord.com",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://development.dl2.discordapp.net/distro/app/development/win/arm64/1.0.1031/DiscordDevelopmentSetup.exe#/DiscordDevelopment-1.0.1031-aarch64-Setup.exe",
-            "hash": "d5ccf43063f4744d59437a6717dcef3848cbe2720d136d9d392994939cbcb78d"
+            "url": "https://development.dl2.discordapp.net/distro/app/development/win/arm64/1.0.1034/DiscordDevelopmentSetup.exe#/DiscordDevelopment-1.0.1034-aarch64-Setup.exe",
+            "hash": "77bb7cb398e0599725f96d1702ff50a8fcb54d61cebd832ce44342698ea58186"
         }
     },
     "installer": {
