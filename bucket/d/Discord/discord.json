@@ -1,5 +1,5 @@
 {
-    "version": "1.0.9272",
+    "version": "1.0.9273",
     "description": "A voice, video and text communication platform.",
     "homepage": "https://discord.com",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9272/DiscordSetup.exe#/Discord-1.0.9272-x86_64-Setup.exe",
-            "hash": "931a78b2c43d8b772b07cb9a9e9ffd385db2d97fcbdeb7b03f46ff083682b1d5"
+            "url": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9273/DiscordSetup.exe#/Discord-1.0.9273-x86_64-Setup.exe",
+            "hash": "c3cc0f95105efd8698425d7d92ced95d7ae0a1d9a55ce443d36fb9d776e1afe0"
         }
     },
     "installer": {
