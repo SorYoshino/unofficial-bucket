@@ -1,5 +1,5 @@
 {
-    "version": "1.151.0-2026.344.5.5",
+    "version": "1.151.0-2026.345.8.55",
     "description": "Visual Studio Code Insiders is a lightweight yet powerful, cross-platform source code editor providing rich support for development, debugging, and extension-based customization for modern web and cloud workloads.",
     "homepage": "https://code.visualstudio.com/insiders",
     "license": {
@@ -14,12 +14,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/8210c003220377e2407ebfb7c1f0850f692cc8d0/VSCode-win32-x64-1.151.0-insider.zip",
-            "hash": "1061ecdbebb3c9b47882d9d5f7f2afa761b69831d611842632e3ddbd78112f57"
+            "url": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/20d998eddb6e754209acfd380463fa0567ac93c2/VSCode-win32-x64-1.151.0-insider.zip",
+            "hash": "0648fcd224c3811057fdbac9f97ee718a061be8c338e74b6c92fd47f5205d1aa"
         },
         "arm64": {
-            "url": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/8210c003220377e2407ebfb7c1f0850f692cc8d0/VSCode-win32-arm64-1.151.0-insider.zip",
-            "hash": "d4637cadba4ee679c6364e320d141fdefa4fd7a147dee81e80b752790f999719"
+            "url": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/20d998eddb6e754209acfd380463fa0567ac93c2/VSCode-win32-arm64-1.151.0-insider.zip",
+            "hash": "2ba78b556ae04b000e45e49a8910e1b18c5475a15de277d0fe2eef740601ec69"
         }
     },
     "pre_install": [
