@@ -1,5 +1,5 @@
 {
-    "version": "1.0.1237",
+    "version": "1.0.1238",
     "description": "A voice, video, and text communication platform for ARM64, offering early access to the newest features via the Public Test Build (PTB) prior to their general release.",
     "homepage": "https://discord.com",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://ptb.dl2.discordapp.net/distro/app/ptb/win/arm64/1.0.1237/DiscordPTBSetup.exe#/DiscordPTB-1.0.1237-aarch64-Setup.exe",
-            "hash": "f196a3a019dbf2e63023591b2740c5bed765c0afa5c21112a45be62a911b9041"
+            "url": "https://ptb.dl2.discordapp.net/distro/app/ptb/win/arm64/1.0.1238/DiscordPTBSetup.exe#/DiscordPTB-1.0.1238-aarch64-Setup.exe",
+            "hash": "9317b1de337b25b4409f4894ec7eeea71ce9bfc1e5e31c5199cd6a8acee24c32"
         }
     },
     "installer": {
