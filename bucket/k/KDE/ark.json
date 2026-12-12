@@ -1,5 +1,5 @@
 {
-    "version": "26.12-2845",
+    "version": "26.12-2863",
     "description": "A graphical archive management utility that allows users to efficiently browse, create, extract, and modify compressed archives through an intuitive user interface.",
     "homepage": "https://apps.kde.org/ark/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/utilities/ark/release-26.12/windows/ark-release_26.12-2845-windows-cl-msvc2022-x86_64.7z",
-            "hash": "ead3d219ea166f1dece0982cf48f16fd0e66f339cd1434714169c81c93e3d075"
+            "url": "https://cdn.kde.org/ci-builds/utilities/ark/release-26.12/windows/ark-release_26.12-2863-windows-cl-msvc2026-x86_64.7z",
+            "hash": "1610a5eef21ae82f4e660a3d005ff8ff32a2abbe122e9bdc3a14e2ed440aecee"
         }
     },
     "bin": "bin\\ark.exe",
