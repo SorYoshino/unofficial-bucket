@@ -1,5 +1,5 @@
 {
-    "version": "4.9.0",
+    "version": "4.9.2",
     "description": "A Windows tool that allows you to preview files quickly by pressing the Space key.",
     "homepage": "https://1218.io/seer/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ccseer/Seer/releases/download/v4.9.0/Seer-4.9.0-portable.7z",
-            "hash": "97e07221cc6f7bca7890d3e00121f25def730d41e6d9c4fce675e44478ccd5b9"
+            "url": "https://github.com/ccseer/Seer/releases/download/v4.9.2/Seer-4.9.2-portable.7z",
+            "hash": "ef90134bd53ce1b1307b42cd0d0c4d177790cea7c29e1e41806b52d1495fd3f0"
         }
     },
     "extract_dir": "Seer",
