@@ -3,8 +3,8 @@ name: Excavator
 on:
   workflow_dispatch:
   schedule:
-    # Runs at 37 minutes past the hour, every 3 hours
-    - cron: '37 */3 * * *'
+    # Runs at 45 minutes past the hour, every 4 hours
+    - cron: '45 */4 * * *'
 
 permissions:
   contents: write
