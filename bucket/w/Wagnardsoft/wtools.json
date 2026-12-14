@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://download.wagnardsoft.com/WTools/WTools%20v1.0.9.8.exe#/WTools-1.0.9.8-x86_64-Portable.exe",
-            "hash": "155e3d3730b42e1b423ea89b2146db3df8638689d3109253831cc88100a14871"
+            "hash": "f0273757089076b9a3ddeb2bca072d467ea41c1a4b609de68a52d760fd12a758"
         }
     },
     "pre_install": [
