@@ -18,7 +18,16 @@
         "}"
     ],
     "installer": {
-        "script": "Expand-7zipArchive -Path \"$dir\\$fname\" -ExtractDir \"WTools v$version\" -Overwrite 'Skip' -Removal"
+        "script": [
+            "Expand-7zipArchive -Path \"$dir\\$fname\" -DestinationPath \"$dir\\tmp\" -Switches '-ir!WTools.exe'",
+            "$executable = Get-ChildItem -Path \"$dir\\tmp\" -Recurse -File | Select-Object -ExpandProperty FullName -First 1",
+            "Remove-Item -Path \"$dir\\tmp\" -Recurse -Force -ErrorAction SilentlyContinue",
+            "if (-not [string]::IsNullOrWhiteSpace($executable)) {",
+            "    Expand-7zipArchive -Path \"$dir\\$fname\" -ExtractDir \"WTools v$version\" -Overwrite 'Skip' -Removal",
+            "} else {",
+            "    Move-Item -Path \"$dir\\$fname\" -Destination \"$dir\\WTools.exe\" -Force -ErrorAction SilentlyContinue",
+            "}"
+        ]
     },
     "shortcuts": [
         [
@@ -53,7 +62,7 @@
         },
         "hash": {
             "url": "https://www.wagnardsoft.com/forums/viewtopic.php?t=$matchTopic",
-            "regex": "(?s)Portable.+?SHA-256.+?$sha256.+?Portable"
+            "regex": "(?s)>Portable.+?SHA-256.+?$sha256.+?Portable"
         }
     }
 }
