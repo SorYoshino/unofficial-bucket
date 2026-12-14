@@ -1,5 +1,5 @@
 {
-    "version": "1.0.1424",
+    "version": "1.0.1425",
     "description": "A voice, video, and text communication platform, serving as the bleeding-edge testing environment for the latest features and architectural updates.",
     "homepage": "https://discord.com",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1424/DiscordCanarySetup.exe#/DiscordCanary-1.0.1424-x86_64-Setup.exe",
-            "hash": "3d875f3eeab2c25f4cfba7008acaa1c6d89ed07c020517bd1ac1de0cd1ace26d"
+            "url": "https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1425/DiscordCanarySetup.exe#/DiscordCanary-1.0.1425-x86_64-Setup.exe",
+            "hash": "5aa4256dd70b8b3448434ab107c929c62b941a2edea6520fac2ee12697569ba4"
         }
     },
     "installer": {
