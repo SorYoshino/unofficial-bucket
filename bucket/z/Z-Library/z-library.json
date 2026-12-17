@@ -1,12 +1,12 @@
 {
-    "version": "3.3.2",
+    "version": "3.3.3",
     "description": "A shadow library project for file-sharing access to scholarly journal articles, academic texts and general-interest books.",
     "homepage": "https://z-lib.sk",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://s3proxy-alp.cdn-zlib.sk/swfs_second_public_files/soft/desktop/Z-Library-latest.exe#/Z-Library-3.3.2-x86_64-Setup.exe",
-            "hash": "95679a8678e8adfc959bb7d3db1969e820dc4eb4553e131be47000d3d0b39e01"
+            "url": "https://s3proxy-alp.cdn-zlib.sk/swfs_second_public_files/soft/desktop/Z-Library-latest.exe#/Z-Library-3.3.3-x86_64-Setup.exe",
+            "hash": "9373b3de16c463b325b50e284ad3d8d98172661a48f823c69b9c0b479773ebcd"
         }
     },
     "installer": {
