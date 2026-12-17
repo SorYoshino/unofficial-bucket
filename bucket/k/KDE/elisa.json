@@ -1,5 +1,5 @@
 {
-    "version": "26.12-4828",
+    "version": "26.12-4855",
     "description": "A music player developed by the KDE community, focused on simplicity, usability, and a pleasant listening experience.",
     "homepage": "https://apps.kde.org/elisa/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/multimedia/elisa/release-26.12/windows/elisa-release_26.12-4828-windows-cl-msvc2026-x86_64.7z",
-            "hash": "c894c4f83b171db524e1856b56edfeaf9d6f2ba7fdb216e8200d26379608cc93"
+            "url": "https://cdn.kde.org/ci-builds/multimedia/elisa/release-26.12/windows/elisa-release_26.12-4855-windows-cl-msvc2026-x86_64.7z",
+            "hash": "b1f56989ee2db239307be2f9d6d553a0c18d6d1ca2a697899af92233f15f0a31"
         }
     },
     "bin": "bin\\elisa.exe",
