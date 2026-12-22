@@ -1,12 +1,12 @@
 {
-    "version": "26.12-8376",
+    "version": "26.12-8397",
     "description": "A universal document viewer developed by KDE.",
     "homepage": "https://okular.kde.org",
     "license": "GPL-2.0-or-later|GFDL-1.3-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/graphics/okular/release-26.12/windows/okular-release_26.12-8376-windows-cl-msvc2026-x86_64.7z",
-            "hash": "4ed98e79fbb895835802e79494b523c1ecff2ae983b993d3567f9d7e81162636"
+            "url": "https://cdn.kde.org/ci-builds/graphics/okular/release-26.12/windows/okular-release_26.12-8397-windows-cl-msvc2026-x86_64.7z",
+            "hash": "682bc0275be22ac93b032a8a170efab797c8c678e8eda87ef58115180b8d089f"
         }
     },
     "bin": "bin\\okular.exe",
