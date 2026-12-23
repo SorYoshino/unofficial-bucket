@@ -1,5 +1,5 @@
 {
-    "version": "26.12-14329",
+    "version": "26.12-14418",
     "description": "A professional video editor supporting multiple formats, advanced editing, effects, audio post-production, and flexible rendering options.",
     "homepage": "https://kdenlive.org",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/multimedia/kdenlive/release-26.12/windows/kdenlive-release_26.12-14329-windows-mingw-x86_64.7z",
-            "hash": "54dda237acc1f6904df03b364e5ea6d4b08a1c1305923bc06799d50563d7e2ce"
+            "url": "https://cdn.kde.org/ci-builds/multimedia/kdenlive/release-26.12/windows/kdenlive-release_26.12-14418-windows-mingw-x86_64.7z",
+            "hash": "8d2247ebab7737684f798de4d2b0081fd1506bc061ca0a040ede8398cf793a82"
         }
     },
     "bin": "bin\\kdenlive.exe",
