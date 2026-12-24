@@ -1,5 +1,5 @@
 {
-    "version": "26.12-7128",
+    "version": "26.12-7133",
     "description": "A cross-platform utility that enables communication and data transfer over local networks, supporting file exchange, clipboard sharing, notification synchronization, remote interaction, and other related capabilities.",
     "homepage": "https://kdeconnect.kde.org",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/network/kdeconnect-kde/release-26.12/windows/kdeconnect-kde-release_26.12-7128-windows-cl-msvc2026-x86_64.7z",
-            "hash": "41a6e3136448965f3d6577b19c440be65e2463b8b2680a3df85a9a376a910b25"
+            "url": "https://cdn.kde.org/ci-builds/network/kdeconnect-kde/release-26.12/windows/kdeconnect-kde-release_26.12-7133-windows-cl-msvc2026-x86_64.7z",
+            "hash": "3fa10fda70d2b1a0f3443eb3a59a3d71507d8327915ff3cf8e6f354162a7d460"
         }
     },
     "bin": "bin\\kdeconnect-cli.exe",
