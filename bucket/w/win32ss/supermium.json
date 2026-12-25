@@ -1,5 +1,5 @@
 {
-    "version": "150.7871.289-r350",
+    "version": "150.0.7871.323-r4",
     "description": "An up-to-date Chromium-based web browser compatible with Windows Vista, 7 and 8.x.",
     "homepage": "https://win32subsystem.live/supermium/",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/win32ss/supermium/releases/download/v150-r350/supermium_150_64_setup_win10_11.exe#/Supermium-150.7871.289-r350-x86_64-Setup.exe",
-            "hash": "256cd927dd30cc0be22204efca3473005e295c3c38143163d29038935bfcd584"
+            "url": "https://github.com/win32ss/supermium/releases/download/v150-r4/supermium_150_64_setup_win10_11.exe#/Supermium-150.0.7871.323-r4-x86_64-Setup.exe",
+            "hash": "79a4e7543922b6eb18c910cc3ccb269982b4bfd6294984c76ad1fd5d9041c632"
         },
         "32bit": {
-            "url": "https://github.com/win32ss/supermium/releases/download/v150-r350/supermium_150_32_setup.exe#/Supermium-150.7871.289-r350-i686-Setup.exe",
-            "hash": "16b16956326ea3f6d7494f2b2a3bb5b50ae686cd39d4029151b9d7208b4b70a7"
+            "url": "https://github.com/win32ss/supermium/releases/download/v150-r4/supermium_150_32_setup.exe#/Supermium-150.0.7871.323-r4-i686-Setup.exe",
+            "hash": "51bc4b091b48033eaf92fb6636e1f50d5968832bc7b2b7c97a3a69ffa6dd1cba"
         }
     },
     "pre_install": [
