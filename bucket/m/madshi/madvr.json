@@ -41,7 +41,7 @@
     "persist": "settings.bin",
     "checkver": {
         "url": "https://www.videohelp.com/software/madVR/version-history",
-        "regex": "(?i)madVR\\s*v([\\d.]+)<"
+        "regex": "(?i)madVR\\s*v([\\d.]+)"
     },
     "autoupdate": {
         "url": "https://www.videohelp.com/download/madVR$cleanVersion.zip"
